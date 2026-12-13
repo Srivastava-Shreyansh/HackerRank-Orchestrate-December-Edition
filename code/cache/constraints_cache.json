@@ -1,0 +1,5858 @@
+{
+  "010ae9cfed8724d985f8908b88db0a1b02bba344d4888aa619d3369ae6ba344c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "01989077bedb4efab935b93fdfb2363db4f6c19d03b746abb0cb3e58a126fe4b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "01dcd74951f48a86ea89c0ca485b7479dc910eb7cebf480ddc035702031eef86": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0260a922ea1ac6a9d9d1cbab306f755480c3a5e8d53fa2745ae8f60ca18b4b5a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "026f477fc56a68bd47df531c3d1312d677aacf9bfeb7904f022728b41aa026d6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "057d43f33c82b55b9b130e052d965525e6d4ee3f8521a30d64ee226b50953199": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "06c0dd3dff37a7f347f31ea53a06800a39324d26f43fedca527b2182d47e16a6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "081d90114a0b77f6cfc937fe007119085cbd39257b6c8b5c19e5fbd5a8b02423": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "08d83587590a8105e26a77d8c6719adf739104e84f4ba26569b5d970f87432d5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0993eaa00fd19a7a7ab3c1093a0aa89ff945cbd5a34262b1fd22ce280abd1bcb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0acfd75ad3c2173d1d6cc673055af419f9b99c45206a63a2ab7352d8c15b3279": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0bf6567ba1f646d0a27ad9135a49988f8c69ee0342c39779b0f1930e1a7c5110": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0ca39ba2486a9ed44a970742346f0143e3b232b2d464b5c962c970e09364541b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "98 have been adjudicated and two are unresolved.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": true
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0db6feafc49c6fc868d89043322b3f61e9605d9634da5ff7ce04b001dee71f31": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 11,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 11 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0dfef74fe81e06e54f0dd893ecae8ff23595cfa5000040d6f817c2caf714fb01": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "0fb4b71eacbad2d1c5cff00cee245d7bd3ede73664ec3b57042131ab33006c0e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "119349501530c5f5b2ab1f830896c5642d91727d8ec4eb38873187b37c38ff95": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "12f77f581843595b613afe759257b8d745bf955bb857b58023fd4518aed55f54": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "131f087a39bedd24a0f6f3a8b3fddd55a7261ed9e57c7cc41804e146e3dda781": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1323513a116c851bfe77a01e6a06cc874d1963f1da93fc05c96c91484cb66fb9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 9,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1351836003f94b64db8ec506775b895980b0c93435a72ba93a5c579b411e08a1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "144d656e914789424220474f510087bc4c7752fdfe4a1ce0ca920755593975d7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "149115cf1efb0c66932eebdf17b82b2bbc4e016d3155b677ace912f9fa67cd12": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "16d3857c8117f8f137fa805c79707ccbe100797d583c83622b0b48f41707919d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "173bed7f7e4487ddc5025f99263d818e11e4b2bbd7e209ecc7666c267f2ed102": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1950185dbe7eb79a012e245a0a3880252965bee4bd3716b6d7f1a004b9ec8f70": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "19c2ed359b99768fc9d0ac7355a7a5e022770febec55e011cd641d0ec1232874": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1a8f6e4496860fbf06089fa407dd0967d9f87432482735df279b8f046d39e71f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1bb513d041126a73911182b53420bf1ccdf92d29d4f39e8cdd3003a140016aeb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1c15068748bc370e0d0cfe19537bd32f23468e7e542ec65e97a9fca1b33ff797": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1cb14e617a792e263a955af5bb0b6e8bb921ae1f12ef9d800e61777d1e8069ad": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "1f1adf28e12430fbdf9836599d3d3a487c808fe85defcd0161a67379fc7f5eca": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "21a347655219d24eb02f9e17446773c2a11877aaed6e5da891f70054aa6936f6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2201e5addc2863073f73484ad505e4fe942e344a77558f27ca8a3e8b43923bf5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "22217b501e4835d9a54013878cb827efbbb27e5534a26ab9a9f74acbdf8eec77": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "22954dc89a7756dbe65251fb9f7d4dc326590752edcd97ab205b82ad27a25bea": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2299d41ff3d81c43ede4e6a7a12eac577d94bdf0fbef29c3de0b3720420a7f77": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "22db87bb0ba8ecc18d21746a406648283088781a21cbe4388dde3a724a753930": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "23896a09fabfff58f6115bb1dde56d7ec8105ee98a24d72cfe32b3b258edd738": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "244bdf26f35faeb41d4704d5daafd36d4eb90ac94d570e587f64bb84c78efbaa": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 11,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 11 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "24803943fcae539867300dc827b4ad1c8c0185c6f84c9fc1715052aff1c55bc1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "25b69a74feeff5f5f9949efecac74c15f8c9e6e246d7bd24d0dc7fa9c4b34e89": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying unit for each product.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "25e409e557105ed696f0f583d5a1e471f0479489531b90e57007f36d9e669cf3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "27dcdc2699fe17b35d03c643394aeb562e12a4ac761c9ea3f4007e637f9b956d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2936fc5f449ede30cb451aeacf46251fcae0163c43cb65777f5aa82a1db34f46": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 11,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 11 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2966d397214608a60f3f5a78ae3f28a8ef33a63102966cee3d60a60f118f0e1a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2bde19359ee408027839f68314785b0b014f8d7506c9295bdb9b2a9d25f43f8a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2c1415c3b70d62dccbe144ce2d46044325d9a0599b16d0ce9fbf6c579c6adcd5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 11,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 11 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2fac6ba8110469eff8b03179702e979bed8819454549b05c0d6878546f5afdd9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "2fe5771007feea38cc4bd1d181750a8f1130442fc93ac15cd781bd0bcfa13a4f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "305c33bbc819cbbe54a0ff203205f15122afef438b1f3a0bcdbb8f6c1fcc3e91": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "306129423cb128035eb334e3f2851fdaa02d7dc10e008ca1d12a8b293f05e494": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "30c31e04ac4cb920ccd55dbac6dc4a7fad6aa6d97ed4c092d61db4ddd552d5f6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "30d9dac286efc845c674bb0d48ecfa238f6509769f724b9e9ee593f9b7168e25": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3214a295ab6013e0bb39cf112980596bde9971d584eabadf88083b3783f8b833": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "324d1fa08bec28c530ea35c0e02f0c19196d70c201c5636a26739f0227cb62c1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "33be58a44193aa49edab4a8b3b7c087c54fffe65748fc1c7fc6851fc4b2f0279": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "34058ea0e45a179fb61b9e9836e0b9850fbb70c3515460d64102496a38ed256b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "342c5079e5b9ca5a1200b2d204823ef037bbff4f047c9ea5474df036966598b2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "347128759ec2fe538f54f9d6085598990eff32280db2d763ac793522a68a1ecd": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3521b7413f9534a85107501f68bd3589d82c797ed30043e50e400ab23c8e0f95": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "35e4590fd4ad6ea04ff8503fbaa90daccd5367aa06fab369ebef9623c632cc64": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "361e983a34bb94c2b6f16e63a2dd6883737b133bafaceefe48bc78eac1193c8b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "367ed86a2442a5bc96f378d218638580e637d89b8a947c5f22330727b8fc161c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "36e1d460980567da26e132e7965972eaf6461fd03d301a520a8746ec5f664873": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "38d4c11ea151171182d5e9a4de3dd76d326675efd52711c5bc701f6dddaed7de": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3939541f0332589fdd28bc98d8724f50d4a1bb6703a67618c7b1a996c499bce1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "399f8c4f9c28f6a50c0e73a606d16daf95b8f74ec3b37141f1438d849fa9817c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "39b121b07c83e8541818535d7bfd07d6829a09e5aec8782d010e59ab0c9f86cb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 9,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "39d8588d108ad4587e17fee3dbb8b96a558cbef0d0dbd4362bc1f485f46e5df3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 9,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "39d9682ca1fe3d0d04539b378ae17ba282b0fa2eec1d30875bc3d8e80da056a2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "39fc3759f0814528c3efee1582f248136e91e2bf80817e6f49cc56d29ca0c9c1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3b7f1f6bab3419749f916053b87339018e4361e347a4d5d60739d0fa3ca531f2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 11,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 11 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3bbdd58dc26c58823a4b23111fc3a97127218942cb287c811854c609a5656283": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3bbefb2943f3e3a8b949291550a7c04074a6e941b9ff4e3a6bce31fd06dd79b9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3c00ccdfdcb29fe8615f62fb3bc57144c204658dc8be608f6cfb85a3037318aa": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3c20063b0bd06f08359d14074983f324df3bcfeb86dd4f17960ddaa71a5242e5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3cca7f197fd9c9df871720f0cda90adc56dae220f5c661027a5c52451c6eb378": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3d1582c076911cc4ece0b3f88b803e514c977c7e2db871c3b9e0c41e242d45af": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3f6c96387a148f332edc0d2982acdd7aa55dd70674d9f7b5d1c36317ccde697e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "3f71b5c0fe573ead81e52944617df01d1244afefd098af7793e9f67b3320ceac": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "40d27c64bff81e46ec42918ae3faad8b65950c850a0d6cad58c7591646729c49": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "40dd1983ae3ed8d8bdc577c01c9d6ed86170907eee2905fc3f5431666b17aecf": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "422552e7a4d9c4ce0e96571cf54d24cc0a4bf08d4928c37342566d852f23633c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "43003d0d9ff9422d7b92b8ff5e660005de91e32e20dee3aea1ae79bc9da7b9f0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "44ba1bd996c98ce3e4393aca180253a2a89c818a9210064e5ed8789d0c5a3c5a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "45d392d5750d3445c8344923bcf76123b97bc9be4db7bde559dee0ccbb3e91a7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4666163990e2168388a3363ca736edabbf405f7acfa67363e3f8e6ea88f34ccb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4743d055fbf412b93ba8b38bf13dafdcdda1ec41a5e02e7fe766bc8f1ad0b8b9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "47e0e7fa03c48ee158cb090ecb96afb203ac3511483b6b7ee667b9bcb25851d3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "48b11398c8dfc09ed5fec7a9275d97c556abc534b948583adaca8315cdf29630": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "48c9755de12d7fd62d5e203472e6bdfa018c41ee44b456b41fa311e8c1083ffb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4903c37ff2221d816c6627b56aae380970d6f8d31b9b8ac29ae7093909165cbd": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "498aed5a3529dd242f4742bcae7f7b3ea978ecba495edcd4e59ee94163d1f7bd": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "49f8a83ed55ea9de8acb09ccaedaa4b6b871fb9e003a6a81a1c694d41f2d6886": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4a21f563ba2a11bcad1e34b5d88d6bb220fd3250d8b42e4743cbb97926b13050": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4ab4904ed6e9a5f93a3a025e40add4dd9039623bf7449155edcf3272802aa8d2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 10,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 10 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4ab810b84e66e3466b47ed7a0912654e40a38b6debb51f8b93fad49dcace671c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4c717ca2adedd9e923dbf9852ec52be4872ad77d4eeaf62312ba4819bdb3415b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4c86142bcbd30a2edf71da3a825059e454cdc8779d92aa6c5b0347ecd1c115b7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4e5f14b5005adf5f9e4b48940edd7959ebf406ed537ca55e675243b2e588f595": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "4f8c2cbed88dcd4fdca3631776f3ee7fd4799d7f39aafb795f1dc253710d310e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5051c4c952616fbb67b4726c1e444ccc964ff72ec62a19335e1ef1429baa8967": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "50bca20c90d6c8abafd793b85780e970bfce10d035c0e81fd59f0e18644c66fe": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying unit for each product.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "514d1b0838b51b75962b1a6867a51d57a9e124f9afa52b0d48072bb593cdecf9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "51676f5f8930cab43aee5ba28732d6968c25e76511273e81d956867ca906f0d7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 8,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 8 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "518313c885add74bd6ef16ad8abf1fcc7a3fcf8f25b9b323519e5427ff1481b8": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5266547ef9b121d7cbea6c21c87d6a06e974bc1977d9fac05aa313a4475ecbc8": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "52fbe160752b3c8a9a235d418554b0971173d561b010850f4915f0ae51a2c697": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "537cd1c507d3614276213bde2c4e33a6c32cf50cf7eef2354a1aa9f95f87f266": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "53ebc37dd8b98710ecc0a9fdc0c739e4cdae31eaedd920ab83d160ed9b716bc2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 9,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "540e256cd4f977096546abe05e66198257ffae5cda0bf0f65f2e93731e9bfdef": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "551beb337311bd6d88f1645fd0761579a5266b42245a6ac1d4b7334fe0f47f11": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying unit for each product.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "553c4823a4324797d0770f69c499007679c0cc03ecc090af25f80e021d8dbcc9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5540857694d7cd3eeea3122ce41bda2fc020e7ea5fb443ae1f8dafb7c8d40f5b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "55a985a914baee022a338a2efd06b772f9bd19e441e9cf884540a5f0e5400718": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "56989c55478ee113b591107fd96e5cbfb9b7a7f33fae1918ae9be57a4c048148": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "598bcad8bf24073f79d4acc1d838b86e31fd136954f8eaf2eabd5c96ceb21ce9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "59c753be58a37089caa517d58bec4ef134873576f1fb81f98b1c4181dda98f8e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "59ee19297c9792eb4f497b8c1a6eb0014804fb33255881de38bca20025f3ee76": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5a6b6b3fe8d26f99e63ae666c6491e475890c1db5428a99a7c332e4b33adadfc": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5b04919393c8d25ebed6aa6189e8ba205dcb33b3ebb28dedbadca99c35a754f0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5b0766a605da6192c474f38387083251c677f9548242c11572c27c67e3bce169": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5b476f1e1e9f811bdbc2abf029c2b8b44f7512462cc179e63261ff9c22921408": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5c8ce3cbad7557428788eb171da4a60224b5355704db0d5b31b523b352ad8ad5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5cc2fc7db60806f97ad732d6329d8a8860483aa5678e3443ae6d92ae7b17d3ab": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5dcaf27015bcfb535498f8cc8d73dc2f4dfdec10857f6122d4c6e7cf3fb84c26": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5dfd61bb8e91b397ca7881c0aff2066e90d166adc5ab69da6b753bf4b8a41551": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "5ff32f025002507fb9da455af791a36006a3b3d7d27b8a04916d05ee6611e6ab": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "605b3a7088b2ae77e650e82ec8fc5d6790cf8d18e5d6e2599b28423e4716d2a3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6081bbbf054f34ce295077f15ebcbd36eab6bd5ebbcfb881f7e539220a01b164": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "608d8a1588d99bc4e864876da75edc20d86151b9a2c682f4f8174d496946cf9d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "61e34bfdd0bfc61cde4f434c4760c26d213cbcf49a653a1e5a5448d546cebc49": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "631a3dab9cf9d0e629f95202c036d741564447a6af4a12ff884c5a1aede82064": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6325aeb98e7b725d2284f6ae19db4373902062a486c00ca4a8b1a52d63350790": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "63ce4d3b277d6d9d9d24218ba1a9f41c9876f0ed64c6ad2b52a52f4be1dcb12d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "63d4462e9a5ea97e81e1a8185ed2c602c1fa3de3b85924d5b5e3960cad10dbba": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "646d35a42ad45caca963a9f7c099593932645abbc523aa7706f1c84010ffb65d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "64a088b419becf8df925922f2fe977bad6ec613bd79d6101c71075fba90df051": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 10,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 10 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "65bc1c3d662d692f55dfed0174235d3b135bc952d8486896a9e9be1e5c8396f1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "66564430ea3a5e177c5e4f0f6bdf7edae4bbc96efe5abeafd459658c8e9c7eb0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "67013d598898272da7c0c067bd65a1fcc1c293162b8a732e8d9566fea21e94a7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "672c73e37ddbbbdc1a5d8386bf16f332e004120b4cf6ee1babeb8d3cf30fa1b3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "676b22575197559be6b09f26159f6f55fd61c75bf5cdd7a1a33834d79d1a7863": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6837a77b146b5670170278a7a531415e77a1a188436f9b79928a7014c8d65aca": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "68429a0f4b2db5096831c3173da8a7aa967228c16efb8987f62ae2c418c63315": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "68d0957796914b109c3b4697ef81cf5d344e93252d2126bd86030c28bc1aaf09": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6958220db1e4ef4276d58bff3ceabd1363949b8f70032d572b2c3d2eaff26760": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6b45c75dceaf968a73b07b5e6b5d432d0a0aacec6ed57823311a9c0dd877e9b3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6b47b37dfa469c332e8fa8cd1e3f70c0a43cb76c8716f22023b6a2934b6bc50a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6e561db225ca9e5181e86b8fb02d5f8a2a98ae2c8915c633daba8e66f8fa8ea9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "6f8777ad184c1766832d49e44e05728c56e751a65c7657128674e71d8c1a546d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7033da0aa5240ba5140d531813354bf4b12b98e7ddb265588f5ac38228631206": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7095ad415340819d281c9672ea050a1d6fc5c003a52a93636f25fca12c17fa4b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "70f1e0f61b40030606fadfcb53049ac18a26d344e5e1a88df84197917826cb48": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "70f72841231f74978dc886710e622397c02a605e3adbefbcfe8650bf3aef9a7f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "70fd936122cf1db5bc58d5c084657c2e3e97b937eaa3c8a96e0f226da47d6dc6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 10,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 10 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "717f2f5651f1fe1ef42d98c16cc98957dc57760b2a5ee1a7aa9724c2d7d6d1d4": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "719315ab30124d32088c23c4d4cf6f895e9324661fa9a4ae7554f75be45a9c2a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "719327897d2428a79b698cbc25cac3e6c6164f8b53013b422f574d9ec87c3e95": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "73444171799f70f36c9af52671037632404a60aff3b340313da80eee7b011ce9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "73a2e3e38e1d7d881c83dbce3d361428ca779320279f44b3433cde9976c6ebbf": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "73e2f25d52cf39ce2a6876597dfb7cbf19da2c7b4947b068a251ea9af6af19bb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "74119afcd8c7b7e45df413fbcf0d6bb3c77dade1cbb87c174e1593b0ffb745d2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7554043e7e7b72cc99641a96fcaaa3bcfe37ccde2cfdfd958339346bf64404f5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7587f6e91e47fd6b2e8a43cbc11409f8133462e7797ab01d01dd25369a449702": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "75f59534d2200fb3fe8709212d7f0bbbab1d956ae07f4383a5d977b5e6f7aaec": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "76e06c14e27e9ab2af06e73fb11c743a9f0acfd669501ff7d5dcd2bccb697817": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "77a1d6855f3233fb7e9db4b5ad9ace5d0a7d9c632542eec7ea1c48391af321a3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "78ef42a5d24ea077ca2e2e284fedb8b6f8f502314519f485e418dd169a416e45": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "798cddad24f939da2ef2ca229d7802852efd9575fd28ba6ae65a098d84a48b20": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7a26cf06ce998a56115acfb4ecc441f912df71abc0d01d370ad7db66afb47ddf": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7a3e920a3e2e647f69cd9da23a04a663034cff9637774261414b3e46e575de36": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7aa724e282690a86b413fbadbbb3a8f07b82a9e569a54eb39474345379e0789f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7af4794655da12249f9574d72013a29ea6ba507d92b2e333caa53d7b3a985e37": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7b9b96bd30270f459822e85896ff3b0707e95c59067dd3cf91d91d2f0c3683fb": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7ba81e6449412dc5bbefbe765a4a10a349854c49abb5bf8bf8dc6e1877d5f54b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7bae56b626749de8dc34486acac2ee2878366d961095e50ca9fac135375e0bc5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7cd0d87d0f3806dbf1048b8873ce56abbbdd78d84edf70e09b4db1a10b6d6837": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7e56897fc2052cc5fe14de2787a1c792d990a6b249dab9d216aaa50ee368173b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7f149488b538f594b2cc2bde53debf7625c58bbc50a65fbd12d16e8b1a797717": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "7f1fc025517529571ba2d32f273412434f7b8b271676a985ca2ba9f1b0866994": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "802d684d0e18138a4321b5da12cd3b861c216e620c55856fb0466bdbf7f16a71": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "803e0159f1100fa4735f5f46760221f1b675a1fcd49c7e840dcb4cdc19ae7abd": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "809f13f09207a609d99675c25536123c0c6cf49bc08f0753869e5b42c8cf5899": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "80fc7321749bf9db3d55cf7f982c306abbbd0e58a54585600ed93ebe0ce4e63b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "80ff9a00ac405d20cc0acda246bae1bbbaf3e2ddce2da3d3c5db30932f519c5e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "81683782ac38e190c08fa321e85ec41f231383740f56bd71110b02443d1ec7c2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "834217ac46e8f21f4366ddd2f12db01439c9243e25980d5554093ac4cfc54714": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "84a48ad9a69633fd44d39afda052cd57fe45dc1752ee941ed463e71894731f20": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "85560c92122978889f2f8c856cff3b8c7d6c5e66549ebfe64354bcbee9356e78": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "856e6373852c087ad62ab7a982ace17fa11ec80ca4076bf0e7ccfce184c87530": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "85dd328c3512d8e6b3b8280b793c2049247a494c04aeb070829f52be8b18bfef": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "87023e95975a9e0d733478da16782f93672ffa152d0b749656a3ae3eea7ebe08": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 10,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 10 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "87199b7039b604eaa10a024c0c60460bb5c853391ee263019cc30aa57b8e9442": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "877a46af9e41dc63ea73a9f4142ebc6984988b2b630382e7033e9133c60d1040": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "879ee26c506b97e5e00b96c886b7bd2a41812beaa317de1ba3954b5cdc915c50": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "question requests using latest published snapshot even if reconciliation is pending",
+    "flagged": true,
+    "source": "deterministic_fallback"
+  },
+  "87b0ed0fe8b82464ffd7c3ba084e553ac67c5717183e566c467011a433b9607d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "89b5185a17f866f34e9ef8b810b009b559f4ae933135e4243560ef093a864e83": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8a03be8d2ce686d00f92e3ba65b1f674bf6ef5a024e9f065c88db261ec1c07ba": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8a272d44736d061799cdee917587f43f309201e4ceb087d42b1ea2c629620d6a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8ba0785485a3716538c8c9bd8e85312241a5085023589e642832521bb3980167": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8bf600c5a96423cf6e0042c49f3ebad162ed9b30696d97f040fc310c20d4d675": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8c4f750b1a2708ca40af8b8c51d848dd79f9beded0fc73d880af10729c395afe": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8c716b7c387d808b111b73a9570ac7cdddf89bbb69d2985d69f03594c77bc34a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8cb874473a4d989b7b40bc71e923a3017dd679981f075e37f5493f79fa789f3d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8e3c953c4e8e096ea8984324d4adc88cc48b6a5bb0e725e05b7fb7ca5ebfa1dc": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "8f2a90f51505f5a71081ca3dc315929a6ccde1febb90bde8307788ef0f2b3f15": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "90a271efa223d41a149822c427a949e6c4d9d82de8bced4c18ad98b4f2a8ee61": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "90f3c8036cf61a62d9a4b0a72ec3c2f6de6af73e5ee09e48c8a7970243f94484": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9116780439b181d049a9ff8511bd9ca92da96d4616f734e51a80cc0b45bf1736": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "93fd87f45a5a34d4c82b352abb8cb0faead17f20b08100e9eb18a6be6aa5cc9e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "940381d287e0d81f40029057d8730e43c3c0e0afb0f1cb66977d0c331889893d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9414a5a150fa2166e7f5aa30e0c5cf6ba4c5f491faff2f6f525d8e75f7165a3f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9463094658943880d7909dc85a83d186452b5b291457450fa320f18cdde6eda3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "956e50c0fc1cf6f8c4830c06b49003965fee7ad747e5718ef3559749f82238f5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "book just one activation block in Dallas\u2013Fort Worth.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "976141a4d35e49d8ea23dfe4911959ccd056c922e2286738c40acbad18e486d7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "978ea0226ad49d4c0f495aa8c31255d856fd6c9eaffb3e5a15a5e14139817d91": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "992ca367c620a328f3b08ad3cf7bc7b6366d6307596817c49a3d2e9168aa3542": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9a8b770b251a1a643e9721118022ea5181d04f0e6b7bffb08dab120306900caa": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9d62c8e141f03dad1e5d9d2cfe3139b73af0793a759bef35257f05c91884ea37": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying unit for each product.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9d8b1f46d7f74ee5748ad6d7d7cbd9179704cf741cae794442721cfaab81ee0d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "9f81cc3ba4fc4f57930a8fb0b268fab4bb38dccb627b3ff8735ae72d713ad33a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a11d2cf88b30103a179bd23712b98be873614e4a458ec891c75085136784eb44": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a14a43da03aa29c19ff927be07cdd3ebc32c86206ea94a9900a3789582bdfe55": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a19a95b70958827315a340cd554ab90ade31ff864269b7b85daafad1b13a57b8": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a346547e5bbf03d72835c77b45d3f4d9f2b792a515c9233ce97c59e1f5f84a60": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a3c04c78ca82cf109e7f238218cb86725d8c5e2a28d68a0d76a5dbb17659a074": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a46c224e7d0002c5e7048784e509b8e53dc6b7ab66235a255d84b6e2f3d6c787": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution for each form of the ad and the request\u2019s offer credit.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a49ea2d160283b3e5b60acfdc7edc193f26b0373694ef874f8c23b418ec5a424": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a580bd2f13849564092f1a0cfda1fe9a2f595a6a1559c3f6c948982ec6edb323": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying unit for each product.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a686cb181f874ad5108ca970324bbad6402539f9417471897861c8d82ee9804c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a7c75d462e51098901c5ca0d8960f3b581d56fd5d3a3168e5489c9da38bc0adf": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a7c99a65cfd70655f0a014ecf34b158555d7a58dbc5536304910c955265d00c5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a7e140d6fa706a46f2d6cbcb00f91063a2d68658b309e762a7fe4d68f1067b53": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "a8db72d7ca60b80405cfa2342e9da9e8afede3166d74acce365ac9c08b83f7e8": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "aa32a85178fa8986c37272619beca7cccc0b4d0c61fba7e0e0d2a24e2e9f81ec": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "aab36f372cf27c1f022ccbd3a38af0d047ba6f42f11f321231a76e0d5db66b8d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ab676d41d181a252af81a047cc162841f4f0e373f04511473c6fef99de3f7727": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 10,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 10 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ab6b678d0b4ecd53870ca266c3fcb13ac658ed969964a28798a66e835f0fe147": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "abef4e1bd686abbf341832c194faf223ead02fc7ed3cc4a6124a40b137068689": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "abef7c9e2d585a8ab6d5324ca2e418f5436ec93f1ca8ff159ebe54cb1e56d95e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ad151b48699a9c322a41872e9149af6a84386671a6040816aeccd6cfc830694c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "adf78954f0e801e22029cb56ed27869d7214d0a82bab86baffbae12d45a486e7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ae270ffc31dcdb1830fe357d2867419e7933224cb914278f943c7ed868942e82": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ae9d5ef888e843975375e24c5112111c66de84403301ef0dbf2d5fe712ff4224": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "aefcd85879af113388a105e861f20a91a3d57d0f69a1810a6c501b9a62250f27": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "aefd1a2e725a8dd690f1f90ab9d92167126827545b25d41d199d5a7d102205a8": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "af83f4da064f9b5efaf77c98773f7353e2f1fe7afc801760b878f98c4955d73e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "afe32ec4873e94256b050a7715f2cabc1adcc41b9d97912e0b27d8dc02a37ade": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b01f9ac39e896b25a93e7aee8df8b5210d4213cf8ab609dcf20693a0d39ef769": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b0f3e56bd53c5dc98c0724e06532707e4893888bbe5ffe57bbb1093d63ccbcbd": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b1443f3cacad0b04fbdc8cb3ca0da8c48a767b34feb7e04221628a94140ac971": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b251a7f496c1a7ffaebb178d860d64a29dca0574da1a3ff57d8abf71153240c5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b498a4ac8b12e3f11df505de6e869d622544090d2e965e5fa516ef76fc5e9fe7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 8,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 8 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b5be4b486443b9e825623aad9604d86806ab80451c2140d5459724e52bbe8dda": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b61d1cb549733bb3e66c3ea896ef4626214afd4abfe5eed8b06d3f7619f5171c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b66b16cfb92babbd905634a28bb5cfd374ef965cff9a64f52797129908e42642": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b6c3fc58aa650d63bab23f9ca59e30abdebfbe1238ed7e799337f17997ad6e97": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b7b291efa2252b5434d4c0a33110d41badd2d48b4470914b420d27cf5f4fb371": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b7bbd189a13f4329c5d3ab76cc6d140ac9a7b398d09154708fbb3f4dfeab4e99": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b7c2c8be86bbf94cf139439adcdab4983a5e5fc25818d1ddf4e5a6f237aa7856": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b7e6643381eb8aff9e42cbc93b1f26359a97981766b17c6b9d7d80b38a879fde": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b8fad1b6aa67b027b82516552d422a42a2a033f6c91d79fcfa8a95cbc619704b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b95460cdc0006ca0fe290aebe0ae71850655a4584b954d873d29e976e1de36b1": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "b9907e61d6a7d705a9772962a5e515b5ce40c6d62edafe536743ab01104f515a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ba2c80bb7e2b48667b4ca4bd07a9ce4d501d42975ec52fbaf51f186871000bf8": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ba4ba99dff5030400b1e6d4f3663daa45b60ca3cc1193ace337dde88122e594a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ba82877b124abc60a2cbb5065858fef03f34ae78d5c84166eb055f0980f50175": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bb0a5396b772de435ecf0332d9b9ae7e373587369a2a798719db169e9c53e7c6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bb3ec00a64df580cee7ac255bb3cdded76df7659918eae8a1e5227b6749a0199": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bb6221b61fb2afd3992cbf067a2b7d3f42e9e8f80a55fda1a52251e371e9dd36": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bd32b6ec20d9549ae651d7fba2a3cf459d4ef0a8d259419cd092d179e0f32c58": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bdca1cd12c788ae2f91a9b613627de1c617e84ef257fab3398aefe376682fd79": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "be7a75602bbf864028f424aa6fdde05deda6c4d60b597c8e6bf29405cd9de7c3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bebd2bbfafc04cdf89ea33daed2a31a9edc1f8e340fb208fad971aadfec9c68a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bf264edf64d9dab82e86d1a30dec1674aed50ebebc9e2b7840db0214db609ecd": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 8,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 8 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "bfd2afde4a23bd25f09a8599e4f67c765320c7c4cf7cba42499ef8500fbad4af": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c1003427e23ee20c7b54cf0599a49b643f3465dfcf012be47f1d66a5b11de578": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "98 have been adjudicated and two are unresolved.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": true
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c17131ccdd69cfdd885e9f92ac5974d3ec25efd32bbfa2c307b0e444c2d0d551": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c17a2208d52614b2c681fcb7c43e39acd0e5f30226821ee62fb3d814095b879a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c3a472030adad20398520ed2e1685e952daf20991248ab42b8061aada436ebac": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c3f8028881fbe54ef4047ceab7fc882a369e0f64bb1adaa62e3d3837d825e800": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c551979c36f85ef6022ce8174bebeb12c2bbd05248ddc7d0b59774d7f84788c6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c69c57cd80cc7dd3386f4c4c050f78d8c95a7be6f08d1ef41203383658fc3e5b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c6da880ecebd33c4e9f2af80898b6681e852a58cdeb73a530ade25d4b01c3d1c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c71e52a9867f16ed3771eea66ba07ce665be2bb1787f14dfedac904122f3a805": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c8143903eb044d59788437d2411f986daf73d1e6febd82a9b481c92f17381870": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c895989363b8e73c27f17b8b96f4250b17d6866414ba7721e338b01a1f2afb5b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c8ba45df9dcf4d57be96c648c584399f56f337e44a28e4c8f21bb770c7d07fb9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "c8c2663b4627492b5d25c40a1971ae193aea6b802800c6d2d6e329eec2621d86": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cad110c18dd6041bb3671f766237a5f01450932cbdd6095a225f92d668f9bed7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 8,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 8 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cad3d3260e2776cd55c1bc2aebae6b8c4630d862f2533d61fb0bebc1f36e3852": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cbc672d84b0c721e234db1835f41e9dd24adf3ffab658079f46b6e1b58735a66": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cc44036fc72637f82471a0de0bd59c3803b69cb3fe3886127c320b673ee5222a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ccc31f2a8dd5cc3046c1a0cd7258985a886773bce708e2a7463e90b85e6eaab5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cccb17acd0ff27113caf5b335178d90b34609af0d6283b4ee625d41149c48488": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cdb22bcab5701a3a85f441c275b030c5a2922a01d8256cd9262a8aa0dba5002c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cdd42ad497bb65cf9b281235ca4362f7e29f8abec3568c9229b49a707b425786": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ce2c41ef2f5b746f9fb1c1e07e919acef29376044bd28148d88ed15359edc7f4": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ce63dbc9684c0c16f8e701ad77e9a86f616db2829ac4febca9ad3c12e4826873": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cf80d959e0ccd1919c9032903efd493f06573c1bb1a45dbe65fe953cdef00f2c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "cf8279ac11920f73d796d463925258854315fe27b0f081307b11ba325ba47c08": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d024c468f64a0d4c10342c1c89b325bafedb9a628aad7ee83677a0282353b394": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d10824469da04e49225b3ccdcf42bd7ff63974e7d3f9b5b4b65cc0d760c22448": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d2ceae906a0a464d5fa99b29540d50e018571e18368d6cf871e04528913e7b74": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d32b4f357957794f41f232fc3348235d58a44652ba4a258c0ee4c494f7d48094": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d3e971bbdda585874fd5e4eb6698e49ea2683b97418d299b8d94bdc71b45906f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d537de645962c4a8bc08ed48a847c4239b609ef05188bd7cb815a3cdfb492425": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d57eb6bdd7c5c2028cca29c2c5d8b04c1c387a229a94d2ee888fab22055bde83": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d5b008f195c4dffdc843e77973d4c037364155f465981b5bd360362bab021e51": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d5eabdfeaf27653d10d6e28e2191d50715774d13367d3db606cf372a5fa27851": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d5ec6ee04082dc633723fd996fedaf65b53f5d09c8dcfac50ffb71d2540bfa2e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "d7993527994a1274ecfea93974832941aca93c982273413c02f751e813b362f5": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dab562e3778823e30ec7132d4d419499af32e92d5ad0b42113605f0185e2d20e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dad262e8b1913eda2ba26861184895f41b36cb9e3e277536e88ffa7b1cd49382": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dadcaa602d7ff72d5136d64f4b5d1d23b781297c4e8e721f34663b7e5de02799": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dc364484550e3977be23f952bce94c88a6664da4ca0351add58c22a35cb6e47d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dc4bf722af1c83487ee9abb95d6b563b2314a70723c8c5387e8d38136b97c3dc": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dca6cde977b011ab8ef8482a698a5a98ae726fb0748e5d107f3c0ccbc064869e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "df75733452ac2937f9da2e7e89884cd0268e04186fe878b0bb51f271c0c06c80": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "df853f0b3020f97a8902f19106b674528a0e212f0e72d59934fcf109e6e8df36": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dfb6ed277bea31bb47c1a76a68760499c6b8046cc61b6a787846748a95453b1a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "dfc736ec6eec3d501014269bcc44b18216ed92b4669df71d5a051cfa36bb5681": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e0535b35b3352724759dc1a2edd386dd6bc450f565f30bdec9b41aaa286a2627": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e103357b48f172d154d12037d822d216f604cf5dbcfef4761660643c3b4c5aff": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e2ed1077288fe177754ef85e8e11aacd3460b0397697a7110d5572aa1a3ad19f": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e37cb583094acfbb58f15036bbc734e57bd27d76277f13a8ccc21f5bdba3d71d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e387a2abc764482777e995b8cb9669326e74ffb7936606d9c47d73ac4d6094d3": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e3b0d31965e2fe516c3b4aaafda0255f36d8a3c7f4d7094a936b37d28f2703a7": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e4d6da031940584e77f69d6610412645ad6206fee04afaed4058372dcb374a27": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e50c7488d1ebc8a03892bbb99515c2bb3e607563af38c866ae3b0880621c4f79": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e5e452058f59bc3acb29bba6bf88707c815cae9c63032c53ae34ac1c5cc89104": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e7293a9e50918dcb18b17f987b8b392127e14a6da41e9621191fd6486c273307": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 11,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 11 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e7f84c403847f3203e70298e08d4892b2a1971c8245fe9c9cf48fe27b9216353": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "e821ce626f7777dc22af14406859a733bac846c90919e33bb8365e7ca972180c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "eac9b40dcd18ae8c180b2f4d8ddc16cb88aa7d8481b6fab72d930f6ab5cf8155": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ec04ad71ad057639ba80ba4e1ddde15141aea0297d7a5b2bd84ba1736d7f2b79": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ec0b65f481f6bb35bb9b0a4153a24694d8326774af9ac0a83ae3eb4b358dd94d": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ed36c534f46b1c3c206b2f64c90713ee892ab6b3d762f3e5a893e30e86267cac": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ed4de5f4ab367a59fab70a9a9f09ca8d4fea4ea013619cd25f300e0e91ffd5d2": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f0c3c3a811ecd808557280a3846ad35130b3ca52f0bb077e783511c5b0c5c07c": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f2e5bb74c596343d669957c918031fe7b8a47894f922e29ced0c0666ee8b0874": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f352f591ebe7fbd7d959aa789994f43c0d3658a0abe8b6dcbc4963ded2d4f5d0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 9,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f45e29144205664a55d589b85abe7f6319ab4970e2ceca87796510289c2849ca": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying unit for each product.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f514b6cfedc8befe9765ca3595b4fe47cb1ef3c5dc34d6495d23e79e34bb1919": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f55460ed91a49358c95bbcb9e46b4b27512411a909524d18d3ef6b4df3a2c62a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f5612dd128bcf5a3252ad75425e85989f897fae4b1da5068412cada9588dbbb9": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f57d48e509428ab52011da4fd208285ae9cf2696ba64c6d7155932e63c2a2e15": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f5b6dd6329b808d529d299b47d03d05a298fa26e6b18343012598c1a09a1a0e0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f5be751d8c11c90338b41de5bfec84d8c876ea55cde8a591e8a9001491c5b163": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f5c0a3182f253c46e55f92572f170f6c5cf3fa047c64afac288525b506cb90c6": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f61fe7098acbabd75744bd9835ada0a3537a394eaa3a836d9fe0d380987bdd57": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f648376f9eb2a1dda5ebab593b64b87910581efbef0aacf4bb8c5e2dcf2e2a93": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f6d20ac3449db32c1c560f4ccdb44237c8d67224b8c870e1a472f96bbcc2cd98": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f71d33a51b0be5575e0b86b38fd8798ebb9b6b138e7814ce8a8bf39f7980c746": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f7847267a6a3b66b8716a0b4a108698b0e29973dbdf1869a542bb23f09748736": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "f9839a4cd33b349e020fd4e1bb7ec7f1c0a06652be1f6f940858cd5246b79cb0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fa646f1b537852e8c778474ea2dda4488dc009802eb6c9b21c0b86994877a75b": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fb29f3b7b9b06972c9b29f7cf19618249c49c54b109fcd8d1f29d8a74938b00a": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fb7d1bc232774cfc328c4c09bfd0ef518b6356db85cda48fddef95ab42e6d342": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fc91f22c52ddedf0b5a7126ff4959f78a2a717821ee4ec473b31d5877f428f19": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fc9534160a3b266fb8f3c637149e95ec8464408a426d4cbe843543fa4e3de8fc": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fde15c5f636ea1951e367f4694a9b0e9cd7cf63740344a025bc01d16e494c3a0": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": true,
+      "reserve_usd": 0.0,
+      "source_quote": "signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "fdfcb2ff6fa5d3572edc90d73b4db578c53f00049e304964bd85320b61f5c794": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  },
+  "ff9ea7d238451b85e1417f3a49fc3ccfd8cf5ccf6e671bb6a83bbcef008abb3e": {
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "deterministic_fallback"
+  }
+}

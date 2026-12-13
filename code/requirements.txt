@@ -1,0 +1,2 @@
+# Python standard library only — no third-party packages required.
+# Tested with Python 3.14 (compatible with Python 3.10+).

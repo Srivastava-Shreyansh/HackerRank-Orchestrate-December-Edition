@@ -1,0 +1,427 @@
+{
+  "0260a922ea1ac6a9d9d1cbab306f755480c3a5e8d53fa2745ae8f60ca18b4b5a": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Count one first sandbox campaign that passes publication verification per eligible marketer.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "026f477fc56a68bd47df531c3d1312d677aacf9bfeb7904f022728b41aa026d6": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "low",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 1,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Count one paid receipt-verified purchase per eligible campaign code.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "06c0dd3dff37a7f347f31ea53a06800a39324d26f43fedca527b2182d47e16a6": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "149115cf1efb0c66932eebdf17b82b2bbc4e016d3155b677ace912f9fa67cd12": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['expected dict, got list']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "2201e5addc2863073f73484ad505e4fe942e344a77558f27ca8a3e8b43923bf5": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "306129423cb128035eb334e3f2851fdaa02d7dc10e008ca1d12a8b293f05e494": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "3939541f0332589fdd28bc98d8724f50d4a1bb6703a67618c7b1a996c499bce1": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "551beb337311bd6d88f1645fd0761579a5266b42245a6ac1d4b7334fe0f47f11": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: [\"source_quote not found in question: 'We can run one more $125 block for Barnes & Noble. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.'\"]",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "7095ad415340819d281c9672ea050a1d6fc5c003a52a93636f25fca12c17fa4b": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "7554043e7e7b72cc99641a96fcaaa3bcfe37ccde2cfdfd958339346bf64404f5": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "87199b7039b604eaa10a024c0c60460bb5c853391ee263019cc30aa57b8e9442": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 150.0,
+      "source_quote": "earns the next $150",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "8c4f750b1a2708ca40af8b8c51d848dd79f9beded0fc73d880af10729c395afe": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 155.0,
+      "source_quote": "Where should the next $155 go?",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "8c716b7c387d808b111b73a9570ac7cdddf89bbb69d2985d69f03594c77bc34a": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['expected dict, got list']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "8e3c953c4e8e096ea8984324d4adc88cc48b6a5bb0e725e05b7fb7ca5ebfa1dc": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['expected dict, got list']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "93fd87f45a5a34d4c82b352abb8cb0faead17f20b08100e9eb18a6be6aa5cc9e": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Use at most one",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "956e50c0fc1cf6f8c4830c06b49003965fee7ad747e5718ef3559749f82238f5": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: [\"source_quote not found in question: 'Book at most one complete block at its signed amount. No partial blocks. ... keep the household transfer-failure ceiling.'\"]",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "9a8b770b251a1a643e9721118022ea5181d04f0e6b7bffb08dab120306900caa": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": 1,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Count one eligible first app open following a new install attributed to the ad.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "9d62c8e141f03dad1e5d9d2cfe3139b73af0793a759bef35257f05c91884ea37": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 125.0,
+      "source_quote": "We can run one more $125 block for Target.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "aefd1a2e725a8dd690f1f90ab9d92167126827545b25d41d199d5a7d102205a8": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": true,
+      "max_funded_ads": 1,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Book at most one complete block at its signed amount. No partial blocks.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "b01f9ac39e896b25a93e7aee8df8b5210d4213cf8ab609dcf20693a0d39ef769": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "b9907e61d6a7d705a9772962a5e515b5ce40c6d62edafe536743ab01104f515a": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 1,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Count one attended Token Spend Management demo per qualifying company.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "c6da880ecebd33c4e9f2af80898b6681e852a58cdeb73a530ade25d4b01c3d1c": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: ['invalid source_quote: None']",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "dadcaa602d7ff72d5136d64f4b5d1d23b781297c4e8e721f34663b7e5de02799": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 1,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "A workspace counts once its first announcement is confirmed live on both assigned channels.",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  },
+  "f352f591ebe7fbd7d959aa789994f43c0d3658a0abe8b6dcbc4963ded2d4f5d0": {
+    "attempts": 2,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": null,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": "LLM output invalid after 2 attempts: [\"source_quote not found in question: 'Can we commit the last $160 today? ... Require at least 9 confirmed outcomes before funding an unproven option.'\"]",
+    "flagged": true,
+    "source": "llm_failed_fallback:gemini-3.1-flash-lite"
+  },
+  "fa646f1b537852e8c778474ea2dda4488dc009802eb6c9b21c0b86994877a75b": {
+    "attempts": 1,
+    "constraints": {
+      "confidence": "high",
+      "full_block_only": false,
+      "max_funded_ads": null,
+      "min_confirmed_outcomes": 1,
+      "per_ad_contribution_override": false,
+      "reserve_usd": 0.0,
+      "source_quote": "Count one eligible paid parlour purchase per campaign code",
+      "use_latest_published_even_if_pending": false,
+      "worst_case_bound": false
+    },
+    "flag_reason": null,
+    "flagged": false,
+    "source": "llm:gemini-3.1-flash-lite"
+  }
+}

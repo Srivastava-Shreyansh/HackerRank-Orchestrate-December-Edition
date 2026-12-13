@@ -1,0 +1,8 @@
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 252, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 233, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 236, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 240, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 211, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 281, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 233, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}
+{"provider": "google_gemini", "model": "gemini-3.1-flash-lite", "purpose": "media_inspect_image", "input_tokens": 1223, "output_tokens": 254, "cached": false, "tier": "free_tier", "estimated_cost_usd": 0.0}

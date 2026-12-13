@@ -1,137 +1,105 @@
-# HackerRank Orchestrate - December 2026
+# Are the Campaigns Working? — Campaign Budget Allocation Agent
 
-## Are the Campaigns Working?
+**HackerRank Orchestrate — December 2026**
 
-Build an agent that tells a marketing agency where to spend its clients’ remaining campaign budgets.
+A deterministic-first, evidence-grounded campaign budget allocation agent with cached multimodal creative inspection and a fully independent stdlib-only evaluator.
 
-Across 30 client campaigns, decide which ads to fund, where to run them, and how much to spend. Use each client’s goal, the metric they need to protect, and the evidence available at the decision date.
+## Quick Start (One Command to Reproduce `output.csv`)
 
-Inspect the copy, image, or video when it could change your recommendation. Use completed A/B comparisons to explain what the evidence supports, or propose a future test when the client needs more evidence.
+**Requirements:** Python 3.10+ (uses **Python standard library only** — zero `pip install` required).
 
-Read [`problem_statement.md`](./problem_statement.md) for the complete challenge contract.
+From the **extracted `code.zip` directory** (with `dataset/` placed beside `main.py`):
+
+```bash
+python3 main.py
+```
+
+*(If running from the repository root where the code sits inside `code/`, run `python3 code/main.py` instead.)*
+
+This regenerates:
+- `output.csv` (working directory root — 500 rows, UTF-8, LF line endings, compact single-line JSON)
+- `evaluation/traces.jsonl` (500 scored agent traces, one per `case_id`)
+- `evaluation/usage_report.md` (runtime token & cost summary from the persistent log)
+
+To run the independent evaluator and regenerate `evaluation/evaluation.md`:
+
+```bash
+python3 evaluation/main.py output.csv dataset/marketing_requests.csv evaluation/evaluation.md
+```
+
+To run the full unit test suite (36 tests across all modules):
+
+```bash
+python3 -m unittest discover -s tests -p "test_*.py" -v
+```
+
+To score against the 37 public sample cases:
+
+```bash
+python3 code/main.py dataset/sample_marketing_requests.csv sample_pred.csv
+python3 code/scorer.py sample_pred.csv
+```
+
+Optional: to refresh the multimodal media cache (`code/cache/media_cache.json`) from scratch, set `GEMINI_API_KEY` in your environment (never commit `.env`) and run:
+
+```bash
+python3 code/run_media_batch.py
+```
 
 ---
 
-## Quick Start
+## Architecture
 
-Clone the repository and open it at the root.
-
-```bash
-git clone https://github.com/interviewstreet/hackerrank-orchestrate-december26.git
-cd hackerrank-orchestrate-december26
-```
-
-Start your AI coding tool from the repository root. Follow the per-turn logging format in [`AGENTS.md`](./AGENTS.md).
-
-Build your agent and evaluator in `code/`. Use the Python starter files or another language, and document your setup and run commands in your solution README.
-
-- Read the supplied files in `dataset/` and use the sample requests and worked plans to check your implementation.
-- Generate one campaign plan for each request in `dataset/marketing_requests.csv`. Write the generated file to `output.csv` in the repository root.
-- Run your evaluator on the agent traces for the scored requests and include the results in `code.zip`.
-
-After implementing the Python starter, run it with the command below.
-
-```bash
-python3 code/main.py
-```
-
-The blank template at [`dataset/output.csv`](./dataset/output.csv) shows the required header. Submit the `output.csv` generated at the repository root.
+1. **`code/loader.py`** — Read-only SQLite (`?mode=ro`) and CSV loader. Enforces `reported_on <= as_of` for outcomes, secondary reports, A/B tests, and video segments, and `reported_on <= as_of AND effective_on <= as_of` for `ad_limits`.
+2. **`code/constraints.py`** — Extracts allocation-changing constraints (`full_block_only`, `max_funded_ads`, `min_confirmed_outcomes`, `worst_case_bound`, `per_ad_contribution_override`, `reserve_usd`) with strict schema validation and exact `source_quote` substring checking, cached by `sha256(question)`.
+3. **`code/metrics.py`** — Deterministic computation of `cost_per_outcome`, `max_confirmed_outcomes`, `net_value`, and secondary metric `%` (`<=` / `>=`). Strictly separates `pending` (`null`), `unavailable` (`null`, e.g., zero denominator), and confirmed `0`. Uses Python `round(x, 2)`.
+4. **`code/allocator.py`** — Deterministic Global Greedy allocator across `eligible == 1` scopes:
+   - Rejects `pending`, `unavailable`, failing secondary limits, zero-cap scopes, blocked `ad_limits` (`remaining_capacity == 0`), and non-positive `net_value`.
+   - Ranks by best primary metric (`net_value / observed spend_usd` for `net_value`, keeping reported `net_value` unchanged) → largest safety margin on secondary limit → largest secondary denominator → `ad_id` → `scope_id`.
+   - Spills remaining scope cap into the next passing ad after an `ad_limit`.
+   - Enforces `full_block_only` (single indivisible block ranked by `floor((block_usd / spend_usd) * qualifying_outcomes)` desc) and `min_confirmed_outcomes`.
+5. **`code/verifier.py`** — Independent pre-write hard-rule checker (eligibility, `meets_limit`, `net_value > 0`, scope caps, active `ad_limits`, non-negative amounts, duplicate keys, exact budget reconciliation).
+6. **`code/media_inspector.py`** — Lazy Gemini (`gemini-3.1-flash-lite`) multimodal inspector for `.jpg` images, `.mp4` videos, and newline-separated carousel frame lists (`split_media_paths()` preserves frame order). Enforces native `responseSchema` + local validation, retries once then flags, caches by `sha256(file_bytes)`, and logs real API tokens to `code/cache/usage_log.jsonl`.
+7. **`code/creative.py` & `code/evidence.py`** — All facts, costs, dates, and `fits_budget` checks come from code. Creative recommendations cite only cached media observations or `video_segment_metrics` report IDs. Completed A/B tests (`ab_tests.sqlite`, `reported_on <= as_of`) are emitted with `status: "analyzed"`.
+8. **`code/evaluation/main.py`** — Fully independent stdlib-only evaluator (zero imports from any agent module, verified by AST unit test). Re-reads all SQLite databases and CSVs directly in `?mode=ro` and writes one verdict per scored `case_id` (`Evidence`, `Reasoning`, `Decision`) to `code/evaluation/evaluation.md`.
 
 ---
 
-## Dataset
+## Why Allocation Constraints Use the Deterministic Extractor (Not `gemini-3.1-flash-lite`)
 
-The supplied performance figures are synthetic. Each request is a separate client decision from the campaign archive. Use `case_id` to find the evidence for that request and `campaign_id` to find the shared brief.
+We tested live `gemini-3.1-flash-lite` constraint extraction on a 10-case smoke test (with native `responseSchema`, `temperature=0.0`). Although JSON schema validity reached `10/10`, **5 of 10 cases produced semantic false positives** that would have broken allocations:
 
-| File or folder | Contents |
+| Case | False-Positive LLM Output | Actual Meaning in Question |
+| --- | --- | --- |
+| `case_37` | `min_confirmed_outcomes: 1` | *"Use the **first** paid app order..."* (event definition, not a threshold) |
+| `case_46` | `min_confirmed_outcomes: 1` | *"its **first** announcement..."* (event definition, not a threshold) |
+| `case_48` | `min_confirmed_outcomes: 1` | *"Count **one** attended demo..."* (event definition, not a threshold) |
+| `case_44` | `reserve_usd: 125.0`, `full_block_only: true` | Total `$125` campaign budget misread as money to withhold |
+| `case_36` | `full_block_only: true`, `max_funded_ads: 1` | *"one more $125 block"* misread as an indivisible single-block cap |
+
+We therefore kept deterministic extraction for numeric/allocation constraints (verified `37/37` on samples, `10/10` exact `full_block_only` fixes on the 500 scored requests, `0` false positives) and used `gemini-3.1-flash-lite` strictly where multimodal reasoning shines: inspecting the 74 unique images, videos, and carousel frames (`74/74 ok`, `0 failed`, `0 low_confidence`).
+
+*(Also note: `gemini-2.5-flash` and `gemini-2.5-flash-lite` both returned `HTTP 404` on `:generateContent` for this API key, so `gemini-3.1-flash-lite` was used.)*
+
+---
+
+## Verification Summary
+
+| Check | Result |
 | --- | --- |
-| [`marketing_requests.csv`](./dataset/marketing_requests.csv) | 500 scored requests with decision dates, budgets, and metric rules |
-| [`sample_marketing_requests.csv`](./dataset/sample_marketing_requests.csv) | 37 sample requests |
-| [`sample_output.csv`](./dataset/sample_output.csv) | 37 worked plans matched to the sample requests by `case_id` |
-| [`campaign_briefs/`](./dataset/campaign_briefs/) | Goals, target audiences, success criteria, budgets, and deadlines for 30 campaigns |
-| [`ads.sqlite`](./dataset/ads.sqlite) | Client and competitor ad copy, call-to-action labels, and media paths |
-| [`media/`](./dataset/media/) | Creative assets referenced in the ad catalog |
-| [`case_scopes.sqlite`](./dataset/case_scopes.sqlite) | Markets, audiences, placements, eligibility, and scope caps |
-| [`delivery_report.sqlite`](./dataset/delivery_report.sqlite) | Ads that ran, delivery dates, impressions, engagement, and spend |
-| [`outcome_reports.sqlite`](./dataset/outcome_reports.sqlite) | Funnel counts and qualifying outcomes by reporting date |
-| [`secondary_reports.sqlite`](./dataset/secondary_reports.sqlite) | Secondary metric counts, denominators, and observation windows |
-| [`ad_limits.sqlite`](./dataset/ad_limits.sqlite) | Ad-specific spending and fulfillment limits |
-| [`ab_tests.sqlite`](./dataset/ab_tests.sqlite) | Completed A/B comparisons and the deliveries assigned to each arm |
-| [`video_segment_metrics.sqlite`](./dataset/video_segment_metrics.sqlite) | Playback and CTA engagement by timestamp range for selected videos |
-| [`output.csv`](./dataset/output.csv) | Blank submission template |
+| Strict sample scorer (`code/scorer.py`, 37 samples) | **`37 / 37 (100.00%)`** headline (`allocations` 37/37, `unallocated` 37/37, `budget` 37/37, `metrics` 270/270 rows, `2970/2970` fields) |
+| Comparisons key P/R/F1 (37 samples) | **`1.0000 / 0.8889 / 0.9412`** |
+| Creative recs key P/R/F1 (37 samples) | **`0.1667 / 0.1429 / 0.1538`** *(see limitation below)* |
+| Independent evaluator (`evaluation/main.py`, 500 cases) | **`500 PASS / 0 FAIL`** (`Evidence 500/500`, `Reasoning 500/500`, `Decision 500/500`) |
+| Unit tests (`code/tests/test_*.py`) | All passing (includes broken fixtures, future-report leak proof, multi-path carousel test, AST zero-import evaluator test, `min_confirmed_outcomes` filter test) |
+| Media coverage (`code/run_media_batch.py`) | **`74 / 74 ok`**, `0 failed`, `0 missing`, `0 low_confidence` |
+| Scored agent traces (`code/evaluation/traces.jsonl`) | **`500 / 500`** unique `case_id`s |
+| Runtime API cost (final scored run) | **`$0.000000`** (cached free tier) |
 
-See the [problem statement](problem_statement.md#input) for how to use the request fields and reporting cutoff.
+## Reproducibility, Cost & Known Limitations
 
----
-
-## Output
-
-Write `output.csv` with these columns in this exact order.
-
-```text
-case_id,allocations_json,unallocated_budget_usd,decision_metrics_json,creative_recommendations_json,comparisons_json,evidence_refs_json,rationale
-```
-
-Include exactly 500 data rows, one per scored `case_id`. Each plan gives the recommended ad variants, scopes, and amounts, plus the unallocated budget, supporting metrics and citations, and a brief rationale. Include a creative recommendation or A/B comparison where the request calls for one.
-
-Each `_json` column holds a JSON array of objects. Use `[]` for an empty array, `null` for a pending or undefined value, and `0` for a measured zero. Use the [JSON field guide](./dataset/output_json.md) as references.
-
----
-
-## Evaluation
-
-Scoring considers whether each plan uses eligible ads and placements, reconciles to the request budget, and supports the client’s objective and secondary limit. It also considers whether the metrics, creative recommendations, comparison findings or test proposals, citations, and rationale follow from the evidence available by `as_of`.
-
-Build and run an evaluator on your agent’s full scored run. Check how the agent retrieved evidence, reasoned about the available results, and reached its final decision. Include the following files in `code.zip`.
-
-```text
-evaluation/evaluation.md
-evaluation/usage_report.md
-```
----
-
-## Chat Transcript
-
-Keep an append-only `log.txt` beside `AGENTS.md`. Each turn should include `User Prompt`, `Agent Response Summary`, `Actions`, and `Context`. Mark any summaries, omissions, and redactions. Follow the [development transcript format](./AGENTS.md#development-transcript).
-
-Export the coding-agent sessions you used to build the solution into `agent-trace.zip`. Put it alongside `log.txt` at the root of `chat_transcript.zip`. Follow the [trace export instructions](./agent_trace_instructions.md).
-
-```text
-chat_transcript.zip
-├── log.txt
-└── agent-trace.zip
-```
-
----
-
-## Packaging and Submission
-
-| Item | Description |
-| --- | --- |
-| `code.zip` | Runnable agent, evaluator, and tools, plus prompts, dependencies, configuration templates, a solution README, scored agent traces, and both evaluation reports |
-| `output.csv` | Generated campaign plans for the 500 scored requests |
-| `chat_transcript.zip` | Development log and exported coding-agent session traces |
-
-Include setup instructions and commands to reproduce `output.csv` and the evaluator results in your solution README. Explain how your agent uses comparisons, how your evaluator reviews decisions, and any nondeterminism that affects reproducibility.
-
-From the repository root, archive the contents of `code/` so the reports land at `evaluation/evaluation.md` and `evaluation/usage_report.md` inside the ZIP. Follow the [Code ZIP instructions](SUBMISSION.md#code-zip) to exclude local files, and move any earlier `code.zip` aside before packaging.
-
-**macOS and Linux**
-
-```bash
-(cd code && zip -r ../code.zip . -x '__pycache__/*' '*/__pycache__/*' '.venv/*' '*/.venv/*' 'node_modules/*' '*/node_modules/*')
-```
-
-**Windows PowerShell**
-
-```powershell
-Compress-Archive -Path .\code\* -DestinationPath .\code.zip
-```
-
-### Submit with Orchestrate MCP
-
-1. Open the [December challenge](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working), click **Setup MCP**, and follow the instructions for your coding assistant. If prompted, sign in with the HackerRank account you registered with and authorize the connection.
-2. Open this repository in your assistant. When your solution is ready, ask **“Help me prepare my December Orchestrate submission.”** Your assistant can check the live requirements and help prepare `code.zip`, `output.csv`, and `chat_transcript.zip` using [SUBMISSION.md](SUBMISSION.md).
-3. Review the files, then ask **“Upload my prepared files and ask me before final submission.”** Check the file list and any warnings before confirming. After final submission, complete the AI interview before its deadline.
-
-You can also upload directly on the challenge page. See [Step 3 · Submit your work](https://help.hackerrank.com/articles/3728112689-hackerrank-orchestrate?lang=en#step-3-submit-your-work) for both options.
+- **Determinism:** With the shipped `code/cache/media_cache.json`, `python3 code/main.py` is 100% deterministic and offline (0 external API calls).
+- **Nondeterminism:** Only re-running `code/run_media_batch.py` from scratch invokes `gemini-3.1-flash-lite` (`temperature=0.0`).
+- **Known limitations:**
+  - **Creative recommendation key P/R (`0.1667 / 0.1429 / 0.1538` on 37 samples):** Strict exact-key matching on `(ad_variant_id, element)` penalizes free-text wording differences (e.g., `delivery copy` vs `visual creative` on `case_33`, `opening shot` vs `video opening` on `case_34`, `second sentence of the copy` vs `visual creative` on `case_636`). Real creative gaps remain on `case_30` (picked `ad_135` instead of `ad_137`) and `case_32` (missed carousel comparison `cup count` on `ad_102`).
+  - Free-text conditional trafficking/crop/finance notes inside `ad_limits.reason` (beyond `max_spend_usd`, `remaining_capacity`, and dates), per-ad contribution overrides in prose (`case_36`, `case_44`, etc.), and subjective copy quality are not automatically parsed/scored; `case_189` is explicitly flagged for its mixed pending-audit phrasing (we safely deferred the pending ad and funded the confirmed passing alternative).
